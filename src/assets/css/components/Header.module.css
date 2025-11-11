@@ -1,0 +1,12 @@
+.header {
+    background-color: greenyellow;
+}
+
+.title {
+    align-self: end;
+    padding-right: 5rem;
+
+    color: transparent;
+    -webkit-text-stroke: 2px white;
+    text-stroke: 2px white;
+}
